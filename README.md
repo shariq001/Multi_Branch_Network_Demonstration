@@ -93,6 +93,4 @@ Only the web application is needed for hosting. Keep the original project files 
 <a href="https://github.com/shariq001"><img src="docs/images/github.svg" alt="GitHub"></a>
 <a href="mailto:shariqfazal123@gmail.com"><img src="docs/images/email.svg" alt="Email"></a>
 
-The original networking lab was a collaboration with **Maliha Mehmood** and **Abdul Sami KK**.
-
 
