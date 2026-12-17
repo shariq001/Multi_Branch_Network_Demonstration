@@ -1,12 +1,12 @@
-<div align="center">
+﻿<div align="center">
 
 # NetScope
 
 **A three-office network configured in Cisco Packet Tracer and demonstrated in Next.js**
 
-Karachi &nbsp; · &nbsp; Hyderabad HQ &nbsp; · &nbsp; Lahore
+Karachi &nbsp; Â· &nbsp; Hyderabad HQ &nbsp; Â· &nbsp; Lahore
 
-[Explore the lab](#the-packet-tracer-lab) &nbsp; · &nbsp; [Run locally](#run-locally) &nbsp; · &nbsp; [Try a failure](#demo-walkthrough) &nbsp; · &nbsp; [Connect](#connect)
+[Explore the lab](#the-packet-tracer-lab) &nbsp; Â· &nbsp; [Run locally](#run-locally) &nbsp; Â· &nbsp; [Try a failure](#demo-walkthrough) &nbsp; Â· &nbsp; [Connect](#connect)
 
 <img src="docs/images/topology.png" alt="NetScope dashboard with all 19 devices, WAN links, packet activity and network traffic" width="100%">
 
@@ -21,7 +21,7 @@ I manually configured the network in **Cisco Packet Tracer** as part of a team p
 <table>
 <tr>
 <td width="45%" align="center">
-<img src="NetScope-LinkedIn.png" alt="Concept illustration of the two branches and headquarters connected by a triangular WAN">
+<img src="./docs/images/concept.png" width="100%" alt="Concept illustration of the two branches and headquarters connected by a triangular WAN">
 <br><sub>Concept illustration</sub>
 </td>
 <td width="55%" align="center">
@@ -33,14 +33,14 @@ I manually configured the network in **Cisco Packet Tracer** as part of a team p
 
 | Layer | Manual configuration | What to explore in NetScope |
 | --- | --- | --- |
-| WAN | Three Cisco 2911 routers in OSPF area 0 with a higher-cost Karachi–Lahore link | Disconnect either primary link and inspect the alternate route. |
+| WAN | Three Cisco 2911 routers in OSPF area 0 with a higher-cost Karachiâ€“Lahore link | Disconnect either primary link and inspect the alternate route. |
 | Access | Four Catalyst 2960 switches with management, staff, unused-port and DMZ VLANs | Inspect a PC to see its VLAN, address and physical neighbor. |
 | Security | Cisco ASA 5506-X with inbound access rules for the shared services | Deny DNS and compare name resolution with IP reachability. |
 | Services | DNS maps `portal.company.com` to the web server at `192.168.100.10` | Follow queries and web requests to their separate destinations. |
 
-**Lab verification** · A Karachi PC received four replies from [its gateway](Project%20SS/Kar%20PC%20to%20Defualt%20Gateway.png) and four from [the Lahore PC](Project%20SS/Kar%20PC%20to%20Lah%20PC.png). The captures establish reachability. The GUI makes the model's chosen path visible.
+**Lab verification** Â· A Karachi PC received four replies from [its gateway](Project%20SS/Kar%20PC%20to%20Defualt%20Gateway.png) and four from [the Lahore PC](Project%20SS/Kar%20PC%20to%20Lah%20PC.png). The captures establish reachability. The GUI makes the model's chosen path visible.
 
-[Packet Tracer file](Project.pkt) &nbsp; · &nbsp; [Project report](Project_Report.docx) &nbsp; · &nbsp; [Presentation](Presentation.pptx)
+[Packet Tracer file](Project.pkt) &nbsp; Â· &nbsp; [Project report](Project_Report.docx) &nbsp; Â· &nbsp; [Presentation](Presentation.pptx)
 
 ## One failure, two views
 
@@ -50,8 +50,8 @@ I manually configured the network in **Cisco Packet Tracer** as part of a team p
 <td width="50%"><img src="docs/images/terminal.png" alt="Simulated traceroute from Karachi through Lahore to the portal in Hyderabad"></td>
 </tr>
 <tr>
-<td><strong>Routing</strong> · Karachi switches to the backup WAN.</td>
-<td><strong>Terminal</strong> · The same route appears in traceroute.</td>
+<td><strong>Routing</strong> Â· Karachi switches to the backup WAN.</td>
+<td><strong>Terminal</strong> Â· The same route appears in traceroute.</td>
 </tr>
 </table>
 
@@ -86,7 +86,7 @@ Only the web application is needed for hosting. Keep the original project files 
 
 ## Connect
 
-**Muhammad Shariq** · Frontend Developer &amp; AI Engineer
+**Muhammad Shariq** Â· Frontend Developer &amp; AI Engineer
 
 <a href="https://muhammad---shariq.vercel.app/"><img src="docs/images/portfolio.svg" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/muhammad---shariq/"><img src="docs/images/linkedin.svg" alt="LinkedIn"></a>
@@ -94,4 +94,5 @@ Only the web application is needed for hosting. Keep the original project files 
 <a href="mailto:shariqfazal123@gmail.com"><img src="docs/images/email.svg" alt="Email"></a>
 
 The original networking lab was a collaboration with **Maliha Mehmood** and **Abdul Sami KK**.
+
 
