@@ -67,6 +67,8 @@ Use Node.js 24 and npm. From the project root, run `npm install` and `npm run de
 4. Open **Security** and deny DNS. In **Terminal**, select a Karachi PC and run `nslookup portal.company.com`. Compare that result with `ping 192.168.100.10`. Restore DNS or use the reset button.
 5. Use focus mode on the topology for presentations. Escape exits focus mode. Pause freezes simulation time, and speed adjusts both animation and traffic generation.
 
+**Live View Here:** [Live_Here](https://multibranchnetworkdemonstration.vercel.app)
+
 ## Model and scope
 
 The physical graph follows `Project SS/Network Topology.png`. Its 19 devices include three routers, four switches, nine PCs, one ASA and two servers. DNS attaches to the Hyderabad switch and the web server attaches to SW-DMZ. The model keeps the documented server IPs even though the diagram shows different attachments. The Lahore router configuration places the observed .70 address on VLAN 20. Unspecified workstation and management addresses are illustrative.
